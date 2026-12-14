@@ -14,7 +14,7 @@
     "@azure/identity": "^4.13.3",
     "@azure/storage-blob": "^12.34.0",
     "@nextup/domain": "*",
-    "@prisma/adapter-mssql": "6.19.3",
+    "@prisma/adapter-mssql": "7.10.1",
     "@prisma/client": "^6.19.3",
     "express": "^5.3.0",
     "heic-convert": "^2.1.0",
